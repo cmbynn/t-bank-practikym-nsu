@@ -1,2 +1,2 @@
-# t-bank-practikym-nsu
-кейсы по проге с 1 курса
+# t-bank-ymka
+кейс ии
